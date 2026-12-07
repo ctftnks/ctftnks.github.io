@@ -40,10 +40,10 @@
     "eslint-config-prettier": "^10.1.8",
     "eslint-plugin-jsdoc": "^65.5.6",
     "eslint-plugin-vue": "^10.12.1",
-    "globals": "^17.14.0",
+    "globals": "^17.15.0",
     "jsdom": "^31.0.1",
-    "mermaid": "^12.3.0",
-    "prettier": "^3.10.1",
+    "mermaid": "^12.4.1",
+    "prettier": "^3.10.2",
     "typedoc": "^0.28.20",
     "typescript": "^6.0.3",
     "typescript-eslint": "^8.74.0",
@@ -52,9 +52,9 @@
     "vitest": "^5.0.0"
   },
   "dependencies": {
-    "@lucide/vue": "^1.82.0",
-    "@vitejs/plugin-vue": "^6.0.11",
-    "vue": "^3.5.46"
+    "@lucide/vue": "^1.87.0",
+    "@vitejs/plugin-vue": "^6.1.1",
+    "vue": "^3.5.47"
   },
   "overrides": {
     "vite": "^8.0.16"
