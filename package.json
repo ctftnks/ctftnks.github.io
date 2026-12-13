@@ -59,6 +59,9 @@
   "overrides": {
     "vite": "^8.0.16",
     "minimatch": "^11.0.10",
+    "typedoc": {
+      "minimatch": "^10.2.5"
+    },
     "glob": "^14.0.6"
   }
 }
