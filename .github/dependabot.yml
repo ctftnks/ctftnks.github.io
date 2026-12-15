@@ -26,10 +26,6 @@ updates:
         patterns:
           - "*"
     ignore:
-      # typescript-eslint and typedoc don't support the TS7 Go compiler API yet.
-      # Re-enable once typescript-eslint releases TS7 support (expected ~TS 7.1).
-      - dependency-name: "typescript"
-        update-types: ["version-update:semver-major"]
       # vitepress-plugin-mermaid@2.0.17 only supports mermaid ^10 || ^11
       - dependency-name: "mermaid"
         update-types: ["version-update:semver-major"]
