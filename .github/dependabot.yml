@@ -21,6 +21,9 @@ updates:
       # vitepress-plugin-mermaid@2.0.17 only supports mermaid ^10 || ^11
       - dependency-name: "mermaid"
         update-types: ["version-update:semver-major"]
+      # typedoc@0.28.20 only supports typescript <= 6.0.x
+      - dependency-name: "typescript"
+        update-types: ["version-update:semver-major"]
 
   # Maintain GitHub Actions dependencies
   - package-ecosystem: "github-actions"
