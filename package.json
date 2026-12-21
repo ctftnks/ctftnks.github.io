@@ -33,7 +33,7 @@
     "@types/node": "^26.6.12",
     "@vitest/coverage-v8": "^5.1.2",
     "@vue/test-utils": "^2.6.0",
-    "dpdm": "^4.3.0",
+    "dpdm": "^5.0.0",
     "esbuild": "^0.28.2",
     "globals": "^17.15.0",
     "jsdom": "^31.3.0",
@@ -41,15 +41,15 @@
     "oxlint": "^1.98.0",
     "prettier": "^3.10.3",
     "typedoc": "^0.28.20",
-    "typescript": "^6.0.3",
+    "typescript": "^7.1.2",
     "vite": "^8.4.4",
     "vitepress": "^1.6.4",
     "vitest": "^5.0.0"
   },
   "dependencies": {
     "@lucide/vue": "^1.94.0",
-    "@vitejs/plugin-vue": "^6.1.1",
-    "vue": "^3.5.47"
+    "@vitejs/plugin-vue": "^6.1.2",
+    "vue": "^3.5.48"
   },
   "overrides": {
     "vite": "$vite",
